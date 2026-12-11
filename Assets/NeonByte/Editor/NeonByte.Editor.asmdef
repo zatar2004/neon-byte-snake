@@ -1,0 +1,18 @@
+{
+    "name": "NeonByte.Editor",
+    "rootNamespace": "NeonByte.EditorTools",
+    "references": [
+        "NeonByte.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
